@@ -1,2 +1,2 @@
 Welcome to the Multinational-Retail-Data-Centralisation wiki!
-- [Solution to 'slow loading time' problem for the data retrieved iteratively from an API]()
+- [Solution to 'slow loading time' problem for the data retrieved iteratively from an API](https://github.com/DJChampney/Multinational-Retail-Data-Centralisation/wiki/Solution-to-'slow-loading-time'-problem-for-the-data-retrieved-iteratively-from-an-API)
