@@ -1,0 +1,1 @@
+# Solution to 'slow loading time' problem for the data retrieved iteratively from an API
