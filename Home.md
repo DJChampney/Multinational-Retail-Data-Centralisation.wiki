@@ -1,2 +1,2 @@
 Welcome to the Multinational-Retail-Data-Centralisation wiki!
-- [Solution to 'slow loading time' problem for the data retrieved iteratively from an API](https://github.com/DJChampney/Multinational-Retail-Data-Centralisation/wiki/Solution-to-'slow-loading-time'-problem-for-the-data-retrieved-iteratively-from-an-API)
+- [Slow iterative Python loop fixed with ThreadPoolExecutor](https://github.com/DJChampney/Multinational-Retail-Data-Centralisation/wiki/Slow-iterative-Python-loop-fixed-with-ThreadPoolExecutor)
